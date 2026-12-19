@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devshayankhan.github.io/sitemap.xml
