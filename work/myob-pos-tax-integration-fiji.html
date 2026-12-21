@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accounting to point-of-sale to tax-authority integration in Fiji | Shayan Khan</title>
+<meta name="description" content="Products flow from MYOB to the shop tills, and every sale is fiscalised with the national tax system. Case study by Shayan Khan (Shayan Arqam Khan), software engineer.">
+<link rel="canonical" href="https://devshayankhan.github.io/work/myob-pos-tax-integration-fiji.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Accounting to point-of-sale to tax-authority integration in Fiji">
+<meta property="og:description" content="Products flow from MYOB to the shop tills, and every sale is fiscalised with the national tax system.">
+<meta property="og:url" content="https://devshayankhan.github.io/work/myob-pos-tax-integration-fiji.html">
+<meta property="og:image" content="https://devshayankhan.github.io/photo.jpg">
+<link rel="icon" href="../photo.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Accounting to point-of-sale to tax-authority integration in Fiji","description":"Products flow from MYOB to the shop tills, and every sale is fiscalised with the national tax system.","url":"https://devshayankhan.github.io/work/myob-pos-tax-integration-fiji.html","author":{"@type":"Person","name":"Shayan Khan","alternateName":"Shayan Arqam Khan","url":"https://devshayankhan.github.io/"},"datePublished":"2026-12-21"}</script>
+<style>
+  :root { --ink:#1c1d21; --muted:#5d616b; --line:#e4e2dc; --bg:#faf9f6; --accent:#1f5f8b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.65 Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 24px 80px; }
+  header { display:flex; gap:28px; align-items:center; }
+  header img { width:128px; height:128px; border-radius:50%; object-fit:cover; flex:none; border:1px solid var(--line); }
+  h1 { font-size:2.3rem; line-height:1.15; margin:0 0 6px; letter-spacing:-0.01em; }
+  .aka { color:var(--muted); font-size:0.95rem; margin:0 0 6px; }
+  .role { margin:0; font:600 0.98rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--accent); }
+  nav { margin:22px 0 0; display:flex; flex-wrap:wrap; gap:8px 18px; font:0.92rem system-ui, -apple-system, "Segoe UI", sans-serif; }
+  a { color:var(--accent); }
+  h2 { font:700 0.8rem/1 system-ui, -apple-system, "Segoe UI", sans-serif; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted); margin:52px 0 16px; padding-top:20px; border-top:1px solid var(--line); }
+  .stats { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; font-family:system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .stats div { border:1px solid var(--line); border-radius:8px; padding:12px; background:#fff; }
+  .stats b { display:block; font-size:1.4rem; }
+  .stats span { font-size:0.82rem; color:var(--muted); }
+  .work { list-style:none; padding:0; margin:0; }
+  .work li { padding:14px 0; border-bottom:1px solid var(--line); }
+  .work b { display:block; }
+  .work small { display:block; margin-top:2px; font:0.85rem system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--muted); }
+  .tools { font:0.95rem/1.8 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  footer { margin-top:56px; font:0.85rem system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--muted); }
+  @media (max-width:600px) { header { flex-direction:column; align-items:flex-start; } .stats { grid-template-columns:repeat(2, 1fr); } h1 { font-size:1.9rem; } }
+  .back { font:0.92rem system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .meta { font:0.9rem system-ui, -apple-system, "Segoe UI", sans-serif; color:var(--muted); margin:0 0 8px; }
+  article h1 { font-size:1.9rem; }
+  article h2 { margin-top:36px; }
+  article li { margin:6px 0; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="back"><a href="../">← Shayan Khan</a></p>
+  <article>
+    <p class="meta">Case study · Laravel · MYOB API · POS (FTP) · FRCS VMS</p>
+    <h1>Accounting to point-of-sale to tax-authority integration in Fiji</h1>
+    <p>A retailer in Fiji kept its product list in MYOB, sold through a separate point-of-sale system, and had to report each sale to the Fiji Revenue and Customs Service (FRCS). Keeping the three in step was manual work, and prices or products often didn't match between them.</p>
+<h2>What I did</h2>
+<ul>
+<li>Built a Laravel application that pulls products and prices from MYOB and pushes them to the tills through the POS system's file exchange.</li>
+<li>Connected sales to the FRCS fiscalisation system so each receipt is registered with the tax authority.</li>
+<li>Hosted it on a Linux server with logs and backups, so problems are visible rather than silent.</li>
+</ul>
+<h2>Result</h2>
+<p>Product changes made once in MYOB reach the shop floor without re-keying, and sales are reported to the tax authority as part of the normal flow.</p>
+    <h2>Working together</h2>
+    <p>I'm Shayan Khan, a software engineer in Karachi working with businesses in the US, UK, Australia and Europe. If you have something similar in mind, email <a href="mailto:dev.shayankhan@gmail.com">dev.shayankhan@gmail.com</a> or message me on <a href="https://www.linkedin.com/in/shayan-arqam-khan/">LinkedIn</a>.</p>
+  </article>
+  <footer>© 2026 Shayan Khan · <a href="../">Home</a></footer>
+</main>
+</body>
+</html>
